@@ -1,0 +1,24 @@
+# Maven / Java build output
+/target/
+
+# Maven wrapper and logs (keep wrapper files if you add them intentionally)
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+
+# Local helper artifacts
+compile-deps.txt
+test-deps.txt
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
